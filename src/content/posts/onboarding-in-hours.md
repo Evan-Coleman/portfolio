@@ -27,7 +27,7 @@ Human readability is paramount. AI writes walls of text and that often has impor
 
 ## What changed
 
-- New employees went from months-year+ until their workstation is set up with everything needed to hours.
+- I onboarded 2 developers on my team to full workstation parity with my own Mac setup in about 2 hours each, down from about a week for basic setup and months to match a full setup.
 - Business and technical questions are now easily answered very quickly with our new information database.
 - Pipeline of refinement -> prod is now standardized and quick.
-- Other teams have adopted my system because I've made it modular and extensible.
+- Every developer on my team (plus a few non-technical teammates) uses it, and 2 more teams are now piloting it and building their own modules because I've made it modular and extensible.

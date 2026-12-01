@@ -50,6 +50,11 @@ Cloudflare Pages also works: build command `npm run build`, output directory `di
 
 ## Résumé downloads
 
-`/res/resume.pdf`, `/res/resume.docx` and `/res/resume.txt` are generated from `src/data/resume.ts` at build time, so they always match the `/resume` page. The shared code is in `src/lib/resume-export.ts`. The same three files are also served as `/res/Evan-Coleman-Resume.pdf`, `.docx` and `.txt`, which is what the résumé page links to. The build fails if the PDF runs past one page.
+Two versions are generated from `src/data/resume.ts` at build time so the web pages and downloads always stay in sync:
+
+- **Concise (1 page)** at `/resume`: served as `/res/Evan-Coleman-Resume.pdf`, `.docx`, and `.txt` (plus `/res/resume.pdf`, `.docx`, `.txt`). The build fails if the PDF runs past one page.
+- **Detailed (2 pages)** at `/resume/detailed`: served as `/res/Evan-Coleman-Resume-Detailed.pdf`, `.docx`, and `.txt` (plus `/res/resume-detailed.pdf`, `.docx`, `.txt`). The build fails unless the PDF renders on two pages.
+
+Shared helpers and format renderers live in `src/lib/resume-export.ts`, `src/lib/resume-pdf.ts`, `src/lib/resume-docx.ts`, and `src/lib/resume-txt.ts`.
 
 To make a private copy with a phone number and personal email, run `RESUME_PHONE="..." RESUME_EMAIL="..." npm run build` locally and take the files from `dist/res/`. Never commit those files, and never set these variables in CI.
