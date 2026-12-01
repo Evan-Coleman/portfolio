@@ -167,7 +167,7 @@ export const education = {
   school: 'Washington State University',
   degree: 'Bachelor’s',
   detail: 'Computer Science, German',
-  year: '2017',
+  year: 'Dec 2016',
 };
 
 /** Personal projects listed on the résumé. Full write-ups live in src/content/projects. */
